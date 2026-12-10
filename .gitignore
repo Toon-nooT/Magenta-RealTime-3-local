@@ -1,0 +1,7 @@
+.hf/
+.venv/
+.certs/
+*.wav
+*.log
+__pycache__/
+

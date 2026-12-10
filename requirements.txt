@@ -1,0 +1,11 @@
+numpy
+huggingface_hub
+safetensors
+ai-edge-litert
+sentencepiece
+resampy
+soundfile
+librosa
+typing_extensions
+gradio==6.16.0
+uvicorn[standard]
